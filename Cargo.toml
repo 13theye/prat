@@ -1,7 +1,7 @@
 [package]
 name = "prat-clock"
 authors = ["13th Eye <jjhh@13theye.com>"]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "GPL-2.0"
 description = "A fast, accurate, thread-safe, and Ableton-Link-compatible musical clock for creative coding projects"
@@ -20,5 +20,5 @@ tokio = { version = "1", features = ["sync"] }
 env_logger = "0.11"
 
 [lib]
-name = "prat"
+name = "prat_clock"
 path = "src/lib.rs"

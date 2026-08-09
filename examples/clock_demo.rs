@@ -1,7 +1,7 @@
 //! Run with: RUST_LOG=debug cargo run --example basic_clock
 //! to also see ClockService/Worker's internal log messages.
 
-use prat::{BeatEvent, BeatSubdivision, ClockService, TickEvent};
+use prat_clock::{BeatEvent, BeatSubdivision, ClockService, TickEvent};
 use std::thread;
 use std::time::Duration;
 
