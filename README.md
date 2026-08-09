@@ -25,7 +25,7 @@ Add Prat to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-prat = "0.1"
+prat-clock = "0.1"
 ```
 
 Prat uses the [`log`](https://docs.rs/log) crate for diagnostics. To see log output, add a backend to your application:
