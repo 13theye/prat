@@ -148,6 +148,11 @@ prat@13theye.com
 
 ---
 
+## Acknowledgements
+Prat builds upon the work of [anzbert](https://www.github.com/anzbert), whose [`rusty_link`](https://docs.rs/crate/rusty_link) provides the foundational interface to Ableton Link.
+
+--
+
 ## License
 Ableton Link is dual licensed under GPLv2+ and a proprietary license.
 This means that Prat has to be under GPLv2+ as well.
