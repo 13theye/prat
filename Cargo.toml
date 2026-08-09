@@ -1,8 +1,14 @@
 [package]
-name = "prat"
+name = "prat-clock"
 authors = ["13th Eye <jjhh@13theye.com>"]
 version = "0.1.0"
 edition = "2021"
+license = "GPL-2.0"
+description = "A fast, accurate, thread-safe, and Ableton-Link-compatible musical clock for creative coding projects"
+repository = "https://github.com/13theye/prat"
+readme = "README.md"
+keywords = ["Ableton", "Link", "clock", "creative-coding", "utility"]
+categories = ["multimedia::audio"]
 
 [dependencies]
 audio_thread_priority = "0.33"
